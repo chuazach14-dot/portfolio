@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erika Nicole Arcega</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0f172a',    /* Sleek Deep Slate Blue Background */
+                        cardBg: '#1e293b',    /* Lighter Slate for Cards */
+                        accentBlue: '#3b82f6',  /* Electric Vivid Blue Accent */
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Neon Cyber Glow for Profile Picture */
+        .glow-avatar {
+            box-shadow: 0 0 50px -10px rgba(59, 130, 246, 0.35);
+        }
+        /* Custom subtle grid wallpaper effect */
+        .grid-bg {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-darkBg text-slate-100 font-sans antialiased grid-bg">
+
+    <header class="fixed top-0 left-0 w-full bg-slate-900/60 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold tracking-wide text-white">
+                Erika Nicole <span class="text-accentBlue">Chua</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wider">
+                <a href="#home" class="text-slate-400 hover:text-accentBlue transition duration-300">HOME</a>
+                <a href="#about" class="text-slate-400 hover:text-accentBlue transition duration-300">ABOUT</a>
+                <a href="#projects" class="text-slate-400 hover:text-accentBlue transition duration-300">PROJECTS</a>
+                <a href="#contact" class="text-slate-400 hover:text-accentBlue transition duration-300">CONTACT</a>
+            </nav>
+            
+            <button id="menu-btn" class="md:hidden text-white focus:outline-none text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900/95 backdrop-blur-lg w-full border-b border-slate-800 px-6 py-6 space-y-4 shadow-xl">
+            <a href="#home" class="block text-base text-slate-300 hover:text-accentBlue">HOME</a>
+            <a href="#about" class="block text-base text-slate-300 hover:text-accentBlue">ABOUT</a>
+            <a href="#projects" class="block text-base text-slate-300 hover:text-accentBlue">PROJECTS</a>
+            <a href="#contact" class="block text-base text-slate-300 hover:text-accentBlue">CONTACT</a>
+        </div>
+    </header>
+
+    <section id="home" class="min-h-screen pt-28 pb-16 flex items-center max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-7 flex flex-col justify-center space-y-6">
+            <span class="text-lg font-medium tracking-widest text-accentBlue uppercase">Hello, I am</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-white leading-none">
+                <span class="bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">Erika Nicole</span><br>
+                <span class="bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">Chua</span>
+            </h1>
+            <p class="text-slate-400 max-w-2xl text-lg leading-relaxed font-light tracking-wide">
+                I'M A STUDENT WHO IS WILLING TO LEARN ABOUT PROGRAMMING.
+            </p>
+            
+            <div class="flex items-center space-x-4 pt-2">
+                <a href="https://www.instagram.com/en_arcega/" target="_blank" class="w-12 h-12 border border-slate-700 rounded-xl flex items-center justify-center text-slate-400 hover:bg-accentBlue hover:text-white hover:border-accentBlue shadow-lg hover:shadow-blue-500/20 transition-all duration-300 text-xl"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/zach.chua.92/" target="_blank" class="w-12 h-12 border border-slate-700 rounded-xl flex items-center justify-center text-slate-400 hover:bg-accentBlue hover:text-white hover:border-accentBlue shadow-lg hover:shadow-blue-500/20 transition-all duration-300 text-xl"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+            
+            <div class="flex flex-wrap items-center gap-4 pt-4">
+                <a href="#contact" class="relative group overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg shadow-blue-600/30 hover:shadow-blue-600/50 transition duration-300">
+                    <span class="relative z-10">Contact Me</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center items-center">
+            <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl border border-slate-700/60 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-sm glow-avatar overflow-hidden">
+                <img src="me.jpg" alt="Erika Nicole Chua" class="rounded-2xl object-cover w-full h-full opacity-90 transition duration-500 hover:scale-105">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 max-w-7xl mx-auto px-6 space-y-12">
+        <div>
+            <h2 class="text-4xl font-extrabold tracking-tight text-white">About <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Me</span></h2>
+            <p class="text-slate-500 text-sm mt-2">A quick introduction about my background and direction as a developer.</p>
+        </div>
+        <div class="bg-gradient-to-br from-cardBg to-slate-900 border border-slate-800/80 rounded-2xl p-6 md:p-8 text-slate-300 leading-relaxed shadow-xl tracking-wide font-light">
+            I AM A STUDENT WHO IS WILLING TO LEARN, AND I ALSO LOVE COOKING BUT NOT CODING, BUT I'M WILLING TO LEARN ABOUT CODING.
+        </div>
+    </section>
+
+    <section class="py-16 max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-extrabold tracking-tight text-white">Educational <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Attainment</span></h2>
+        <p class="text-slate-500 text-sm mt-2 mb-12">My academic background and current studies.</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-gradient-to-b from-cardBg to-slate-900/60 border border-slate-800 border-t-4 border-t-accentBlue p-8 rounded-2xl space-y-3 shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <span class="text-xs font-bold text-accentBlue tracking-widest uppercase block">College</span>
+                <h3 class="text-lg font-bold text-white tracking-wide">STI College Global City</h3>
+            </div>
+            
+            <div class="bg-gradient-to-b from-cardBg to-slate-900/60 border border-slate-800 border-t-4 border-t-slate-600 p-8 rounded-2xl space-y-3 shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <span class="text-xs font-bold text-slate-500 tracking-widest uppercase block">Highschool</span>
+                <h3 class="text-lg font-bold text-white tracking-wide">Pitogo High School</h3>
+            </div>
+
+            <div class="bg-gradient-to-b from-cardBg to-slate-900/60 border border-slate-800 border-t-4 border-t-slate-600 p-8 rounded-2xl space-y-3 shadow-xl transition-all duration-300 hover:-translate-y-1">
+                <span class="text-xs font-bold text-slate-500 tracking-widest uppercase block">Elementary</span>
+                <h3 class="text-lg font-bold text-white tracking-wide">Sanjose Elementary School</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPDATED FEATURED PROJECTS SECTION -->
+    <section id="projects" class="py-20 max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-extrabold tracking-tight text-white">Featured <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Projects</span></h2>
+        <p class="text-slate-500 text-sm mt-2 mb-8">System implementation build-outs.</p>
+
+        <!-- Project Grid Cards Showcase Container -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Project Card 1 -->
+            <div class="bg-gradient-to-br from-cardBg to-slate-900 border border-slate-800/80 rounded-2xl p-6 shadow-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-slate-700">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="p-3 bg-blue-950/50 rounded-xl border border-blue-900/40 text-accentBlue">
+                            <i class="fa-solid fa-gamepad text-2xl"></i>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 bg-blue-950/60 text-[10px] font-semibold rounded-lg text-blue-400 border border-blue-800/50 uppercase tracking-wider">Python</span>
+                            <span class="px-3 py-1 bg-slate-800 text-[10px] font-semibold rounded-lg text-slate-300 border border-slate-700 uppercase tracking-wider">Pygame</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 tracking-wide">Cyber Dash: Neon Runner</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed mb-4">
+                        A structured 2D endless side-scroller game developed using object-oriented programming concepts. Features smooth collision management, infinite dynamic background rendering, and custom particle text effects upon gathering dynamic object layers.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-800/60 flex items-center justify-between text-xs text-slate-500">
+                    <span><i class="fa-solid fa-layer-group mr-1.5"></i>Game Dev Architecture</span>
+                    <span class="text-accentBlue hover:underline cursor-pointer">View Details <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="bg-gradient-to-br from-cardBg to-slate-900 border border-slate-800/80 rounded-2xl p-6 shadow-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-slate-700">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="p-3 bg-indigo-950/50 rounded-xl border border-indigo-900/40 text-indigo-400">
+                            <i class="fa-solid fa-shuttle-space text-2xl"></i>
+                        </div>
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 bg-blue-950/60 text-[10px] font-semibold rounded-lg text-blue-400 border border-blue-800/50 uppercase tracking-wider">Python</span>
+                            <span class="px-3 py-1 bg-slate-800 text-[10px] font-semibold rounded-lg text-slate-300 border border-slate-700 uppercase tracking-wider">Game Dev</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2 tracking-wide">Retro Space Invaders Remake</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed mb-4">
+                        A modern absolute reconstruction of the retro arcade shooter. Built around state management loops, managing player vectors, projectile spawning frequencies, automated enemy matrix grids, and delta-time frame rate scaling configurations.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-800/60 flex items-center justify-between text-xs text-slate-500">
+                    <span><i class="fa-solid fa-clock-history mr-1.5"></i>State Loop System</span>
+                    <span class="text-accentBlue hover:underline cursor-pointer">View Details <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto space-y-4">
+            <h2 class="text-4xl font-extrabold tracking-tight text-white">Contact <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Me</span></h2>
+            <p class="text-slate-500 text-sm mb-10">Feel free to reach out for projects, collaboration, or learning opportunities.</p>
+        </div>
+        
+        <div class="bg-gradient-to-br from-cardBg to-slate-900 border border-slate-800 rounded-3xl p-8 max-w-3xl mx-auto text-center space-y-5 shadow-2xl relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-500/10 rounded-full blur-3xl"></div>
+            
+            <p class="text-base text-slate-300"><strong class="text-white font-medium mr-2">Email:</strong> chuazach14@gmail.com</p>
+            <p class="text-base text-slate-300"><strong class="text-white font-medium mr-2">Phone:</strong> 09497101627</p>
+            <p class="text-base text-slate-300"><strong class="text-white font-medium mr-2">Location:</strong> 9263 mactan st guadalupe nuevo makati city</p>
+            
+            <div class="w-full h-[1px] bg-slate-800 my-6"></div>
+            
+            <p class="text-sm text-blue-400 font-bold tracking-wide uppercase bg-blue-950/40 inline-block px-4 py-2 rounded-xl border border-blue-900/50">
+                Accessible for learning opportunities, teamwork, and projects.
+            </p>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-900 bg-slate-950 py-8 text-center text-xs text-slate-500 tracking-wider">
+        &copy; 2026 Erika Nicole Chua. All Rights Reserved.
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
